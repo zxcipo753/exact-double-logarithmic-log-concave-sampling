@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using the results or the verification program."
+title: "The Exact Double-Logarithmic Query Exponent for Well-Conditioned Log-Concave Sampling"
+version: 1.0.0
+date-released: "2026-12-20"
+authors:
+  - family-names: Peng
+    given-names: Qian
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+contact:
+  - family-names: Peng
+    given-names: Qian
+    email: qianpeng@student.unimelb.edu.au
+preferred-citation:
+  type: unpublished
+  title: "The Exact Double-Logarithmic Query Exponent for Well-Conditioned Log-Concave Sampling"
+  year: 2026
+  version: 1.0.0
+  authors:
+    - family-names: Peng
+      given-names: Qian
+      email: qianpeng@student.unimelb.edu.au
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+    - family-names: Wu
+      given-names: Peiwei
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+keywords:
+  - log-concave sampling
+  - first-order query complexity
+  - Gaussian transport
+  - strong convexity
+  - warm starts

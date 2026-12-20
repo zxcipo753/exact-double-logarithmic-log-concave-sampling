@@ -1,0 +1,35 @@
+{
+  "title": "The Exact Double-Logarithmic Query Exponent for Well-Conditioned Log-Concave Sampling",
+  "version": "1.0.0",
+  "publication_date": "2026-12-20",
+  "publisher": "Zenodo",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    }
+  ],
+  "description": "Let N be the least uniform cap on exact value-and-gradient queries needed for one sample from a density proportional to exp(−V) in dimension d, given the minimizer of a 1-strongly convex potential with κ-Lipschitz gradient. For each fixed κ > 1 and error 1/4, log log N divided by log log d converges to 1/2. With L = log d, the bounds on log N are c√(L / log L) from below and C_κ√(L log L) from above. They apply to total variation, either orientation of relative entropy and Euclidean Wasserstein distance of order two. The gradient-only upper bound uses independent noisy copies of each translated center and a weighted sensitivity estimate. A construction with several correlated pairs of Gaussian tensor fields per level gives a lower bound even in worst-case expectation, with known mean and one draw from an unknown smooth positive even law whose density ratio to the target lies in [1/100, 3]. For D = log(1/(κ−1)) between L^(1/2+γ) and (1/2−η)L, with fixed 0 < γ, η < 1/2, log(1+N) has order (L/D) log L.",
+  "keywords": [
+    "log-concave sampling",
+    "first-order query complexity",
+    "Gaussian transport",
+    "strong convexity",
+    "warm starts"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/exact-double-logarithmic-log-concave-sampling",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
